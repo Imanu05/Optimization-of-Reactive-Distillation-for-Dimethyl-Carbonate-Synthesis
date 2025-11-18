@@ -44,4 +44,4 @@ The target outputs include:
 
 ## Contact
 For project discussion or collaboration:  
-**vimals24@iitk.ac.in**
+**anuragy24@iitk.ac.in**
